@@ -8,10 +8,10 @@ network, no clock, no randomness: the output is fully deterministic.
 import os
 
 CALL = (
-    "Bitcoin closes tomorrow above $50,000, extending the rebound from "
-    "Saturday's $40,875 low after the joint Anthropic-OpenAI statement "
-    "restored risk appetite. "
-    "A daily close below $45,800 invalidates the call."
+    "Bitcoin closes tomorrow above $50,000, extending the 18% rebound "
+    "from Saturday's $40,875 low as BlackRock, Coinbase and Fidelity "
+    "back a quantum-resistant signature plan ahead of the Fed decision. "
+    "A daily close below $46,500 invalidates the call."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
